@@ -9,7 +9,7 @@ When the switch is on, the circuit is completed. Electric current flows through 
 ![theory 3](https://github.com/YuAn0630/makerspace-breadboardcar/blob/main/breadboard%20theory.PNG)
 
 # Tips 
-* Most of the breadboard has a cover under the breadboard which is hard to let the glue to stick the wheels on it. Use suitable materials to cover on the surface under the breadboard to ensure the wheels can stick with the breadboard.
+* Most of the breadboard has a cover under the breadboard which is hard to let the glue to stick the wheels on it. Use suitable materials to cover on the surface under the breadboard to ensure the wheels can stick with the breadboard. (cellophane tape)
 ![tips 1](https://github.com/YuAn0630/makerspace-breadboardcar/blob/main/Capture33.PNG)
 
 * Make sure that the height of the motor is high enough from the land to make sure the propeller doesn't hit the ground when turning.
