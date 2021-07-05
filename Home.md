@@ -11,6 +11,7 @@ When the switch is on, the circuit is completed. Electric current flows through 
 ![tips 1](https://github.com/YuAn0630/makerspace-breadboardcar/blob/main/211690443_235405678397694_2254984682608190672_n.v1.jpg)
 
 * Make sure that the height of the motor is high enough from the land to make sure the propeller doesn't hit the ground when turning.
+![tips 2](https://github.com/YuAn0630/makerspace-breadboardcar/blob/main/210401563_1841892676002915_3251331007688880954_n.v1.jpg)
 
 * Always prepare to catch the breadboard car when the switch is turned on to prevent it from damage when hit on a hard surface.
 
